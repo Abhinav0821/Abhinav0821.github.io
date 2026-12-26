@@ -7,7 +7,7 @@ Plain HTML/CSS/JS, no build step.
 ```
 index.html            all content
 assets/css/style.css  styles (dark/light theme tokens at the top)
-assets/js/main.js     theme toggle, scroll-spy nav, project filters, reveal animations
+assets/js/main.js     theme toggle, scroll-spy nav, project filters, dusk backdrop, glass refraction
 assets/favicon.svg
 assets/Abhinav_Kashyap_Resume.pdf   <- drop your latest résumé here
 ```
